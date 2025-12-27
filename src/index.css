@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary-color: #e65100; /* Warm Orange */
+  --secondary-color: #1f2937; /* Dark Gray */
+  --accent-color: #fbbf24; /* Amber */
+  --bg-color: #f9fafb;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-color);
+  color: #111827;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Playfair Display', serif; /* Elegant heading font */
+}
+
+.ant-menu-item-selected {
+  background-color: #fff7ed !important; /* Orange-50 */
+  color: #c2410c !important; /* Orange-700 */
+}
+
+.ant-menu-item-selected::after {
+    border-right: 3px solid #c2410c !important;
+}
+
+.ant-layout-sider {
+    background: #ffffff !important;
+}
+
